@@ -1,0 +1,19 @@
+<h1>Virtual Food Test Lab — Proteins, Lipids, Starch, Reducing Sugars</h1>
+<div class="note">Samples: 1 DI water (neg ctrl), 2 Positive control, 3 Bread, 4 Cheese Bread, 5 Banana, 6 Milk</div>
+
+<div class="row" id="tubes"></div>
+
+<div style="margin-top:14px;text-align:center">
+  <label for="test">Choose test:</label>
+  <select id="test">
+    <option value="none">-- select a test --</option>
+    <option value="protein">Protein — Biuret</option>
+    <option value="lipid_ethanol">Lipid — Ethanol Emulsion</option>
+    <option value="starch">Starch — Iodine</option>
+    <option value="reducing">Reducing Sugars — Benedict</option>
+  </select>
+  <button id="apply" class="bigbtn">Apply to selected tubes</button>
+  <button id="reset" class="bigbtn">Reset all</button>
+</div>
+
+<div class="legend" id="legend"><strong>Color Key:</strong></div>
